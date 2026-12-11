@@ -1,0 +1,19 @@
+# Build output
+build/
+[Bb]uild-*/
+cmake-build-*/
+vcpkg_installed/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.o
+
+# Editor / OS noise
+.vs/
+.vscode/
+Thumbs.db
+desktop.ini
+
+# Reference material not for redistribution
+*.pdf
